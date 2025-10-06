@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Ua Perm",
+    "type": "Edge",
+    "algorithm": "R U' R U R U R U' R' U' R2",
+    "image": "🔵"
+  },
+  {
+    "id": 2,
+    "name": "Ub Perm",
+    "type": "Edge",
+    "algorithm": "R2 U R U R' U' R' U' R' U R'",
+    "image": "🔵"
+  },
+  {
+    "id": 3,
+    "name": "Z Perm",
+    "type": "Edge",
+    "algorithm": "M2 U M2 U M' U2 M2 U2 M' U2",
+    "image": "🔵"
+  },
+  {
+    "id": 4,
+    "name": "H Perm",
+    "type": "Edge",
+    "algorithm": "M2 U M2 U2 M2 U M2",
+    "image": "🔵"
+  },
+  {
+    "id": 5,
+    "name": "Aa Perm",
+    "type": "Corner",
+    "algorithm": "x R' U R' D2 R U' R' D2 R2 x'",
+    "image": "🔴"
+  },
+  {
+    "id": 6,
+    "name": "Ab Perm",
+    "type": "Corner",
+    "algorithm": "x R2 D2 R U R' D2 R U' R x'",
+    "image": "🔴"
+  },
+  {
+    "id": 7,
+    "name": "T Perm",
+    "type": "Both",
+    "algorithm": "R U R' U' R' F R2 U' R' U' R U R' F'",
+    "image": "🟣"
+  },
+  {
+    "id": 8,
+    "name": "J Perm (Ja)",
+    "type": "Both",
+    "algorithm": "x R2 F R F' R U2 r' U r U2 x'",
+    "image": "🟣"
+  }
+]

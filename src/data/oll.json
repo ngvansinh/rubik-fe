@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "OLL 1",
+    "type": "Dot",
+    "algorithm": "R U2 R2' F R F' U2 R' F R F'",
+    "image": "🟨"
+  },
+  {
+    "id": 2,
+    "name": "OLL 2",
+    "type": "Dot",
+    "algorithm": "F R U R' U' F' f R U R' U' f'",
+    "image": "🟨"
+  },
+  {
+    "id": 3,
+    "name": "OLL 3",
+    "type": "L Shape",
+    "algorithm": "f R U R' U' f' U' F R U R' U' F'",
+    "image": "🟨"
+  },
+  {
+    "id": 4,
+    "name": "OLL 4",
+    "type": "L Shape",
+    "algorithm": "f R U R' U' f' U F R U R' U' F'",
+    "image": "🟨"
+  },
+  {
+    "id": 5,
+    "name": "OLL 5",
+    "type": "Square",
+    "algorithm": "r U2 R' U' R U' r'",
+    "image": "🟨"
+  },
+  {
+    "id": 6,
+    "name": "OLL 6",
+    "type": "Square",
+    "algorithm": "r' U2 R U R' U r",
+    "image": "🟨"
+  },
+  {
+    "id": 7,
+    "name": "OLL 7",
+    "type": "Lightning",
+    "algorithm": "r U R' U R U2 r'",
+    "image": "🟨"
+  },
+  {
+    "id": 8,
+    "name": "OLL 8",
+    "type": "Lightning",
+    "algorithm": "r' U' R U' R' U2 r",
+    "image": "🟨"
+  }
+]
